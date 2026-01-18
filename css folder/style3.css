@@ -1,0 +1,13 @@
+.fancy{
+    background-color: black;
+    color :white;
+}
+
+.sexy{
+    background-color: yellow;
+}
+
+.fancy.sexy{
+    font-size :28px;
+    font-family: 'Helvetica','Times New Roman','San-serif';
+}
